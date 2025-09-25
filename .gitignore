@@ -1,0 +1,16 @@
+
+# Исполняемые файлы
+matrix_app
+test_app
+
+# Документация Doxygen
+docs/html/
+docs/latex/
+
+# Файлы сборки
+*.o
+*.out
+*.dSYM/
+
+# Системные файлы
+.DS_Store
