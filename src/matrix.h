@@ -1,13 +1,13 @@
 #ifndef MATRIX_H
 #define MATRIX_H
 
-#include <stdexcept>
-
-// Структура матрицы
+/**
+ * @brief Структура для представления матрицы
+ */
 typedef struct {
-    double** data;  // двумерный массив данных
-    int rows;       // количество строк
-    int cols;       // количество столбцов
+    double** data;  // Указатель на двумерный массив данных
+    int rows;       // Количество строк в матрице
+    int cols;       // Количество столбцов в матрице
 } Matrix;
 
 // Базовые операции
@@ -20,5 +20,6 @@ Matrix matrix_transpose(Matrix m);
 // Вспомогательные функции
 void print_matrix(Matrix m);
 Matrix matrix_from_array(double* data, int rows, int cols);
-
+double matrix_sum(Matrix m);
 #endif
+

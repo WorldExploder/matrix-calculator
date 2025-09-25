@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "make",
+            "args": ["all"],
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test"],
+            "group": "test"
+        },
+        {
+            "label": "doc",
+            "type": "shell",
+            "command": "make",
+            "args": ["doc"],
+            "group": "build"
+        }
+    ]
+}

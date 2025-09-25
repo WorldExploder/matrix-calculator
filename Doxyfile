@@ -1,0 +1,8 @@
+# Установите следующие параметры:
+INPUT                  = src/
+OUTPUT_DIRECTORY       = docs/
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+GENERATE_LATEX         = NO
+GENERATE_HTML          = YES
